@@ -1,0 +1,6 @@
+{
+  "name": "SehatHarian",
+  "description": "Aplikasi pelacak kesehatan harian untuk memantau berat badan, konsumsi air, dan waktu tidur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
